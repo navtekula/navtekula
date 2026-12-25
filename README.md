@@ -13,7 +13,7 @@ I use Git and GitHub to manage and document my development work.
 ## Technical Skills
 
 - **Languages:** C, C++, Python, Java
-- **Web development:** Vue.js
+- **Web development:** HTML & CSS, Vue.js
 - **Game development:** Unreal Engine 5, Blueprint visual scripting
 - **Animation and gameplay:** Unreal Engine animation systems
 - **Tools and workflows:** Git, GitHub
